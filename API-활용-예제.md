@@ -75,7 +75,7 @@ while True:
 
 ### ➡️ 더 알아보기  
 라쿤봇의 작업영역을 더 자세히 알고 싶다면 아래 링크에서 확인할 수 있습니다.  
-[**라쿤봇 작업 영역**](https://github.com/RobomationLAB/RaccoonBot_Guide_KR/wiki/%EB%A1%9C%EB%B4%87-%EC%82%AC%EC%96%91#%EC%9E%91%EC%97%85-%EC%98%81%EC%97%AD-workspace) 
+[**라쿤봇 작업 영역**](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%84%A4%EB%AA%85#%EC%9E%91%EC%97%85-%EC%98%81%EC%97%AD-workspace) 
 
 
 <br><br>
@@ -213,8 +213,8 @@ wait(1000)
 
 
 ### ➡️ 더 알아보기  
-라쿤봇의 Home 자세를 더 자세히 알고 싶다면 아래 링크에서 확인할 수 있습니다.  
-[**라쿤봇 Home 자세**](https://github.com/RobomationLAB/RaccoonBot_Guide_KR/wiki/%EC%82%AC%EC%9A%A9%EB%B2%95#%EC%B4%88%EA%B8%B0-%EC%9C%84%EC%B9%98-home-position) 
+라쿤봇의 Home 위치를 더 자세히 알고 싶다면 아래 링크에서 확인할 수 있습니다.  
+[**라쿤봇 Home 위치**](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%84%A4%EB%AA%85#%EC%B4%88%EA%B8%B0-%EC%9C%84%EC%B9%98-home-position) 
 
 
 <br><br>
@@ -1557,10 +1557,10 @@ raccoon.move_to(10, 10, 15)
 
 ### ➡️ 더 알아보기  
 라쿤봇의 작업영역을 더 자세히 알고 싶다면 아래 링크에서 확인할 수 있습니다.  
-[**라쿤봇 작업 영역**](https://github.com/RobomationLAB/RaccoonBot_Guide_KR/wiki/%EB%A1%9C%EB%B4%87-%EC%82%AC%EC%96%91#%EC%9E%91%EC%97%85-%EC%98%81%EC%97%AD-workspace)  
+[**라쿤봇 작업 영역**](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%84%A4%EB%AA%85#%EC%9E%91%EC%97%85-%EC%98%81%EC%97%AD-workspace)  
 
 라쿤봇의 좌표계를 더 자세히 알고 싶다면 아래 링크에서 확인할 수 있습니다.  
-[**라쿤봇 좌표계**](https://github.com/RobomationLAB/RaccoonBot_Guide_KR/wiki/%EB%A1%9C%EB%B4%87-%EC%82%AC%EC%96%91#%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A2%8C%ED%91%9C%EA%B3%84-base-coordinate-system)  
+[**라쿤봇 좌표계**](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%84%A4%EB%AA%85#%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A2%8C%ED%91%9C%EA%B3%84-base-coordinate-system)  
 
 역기구학과 순기구학을 더 자세히 알고 싶다면 아래 링크에서 확인할 수 있습니다.  
 [**역기구학과 순기구학**](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/4DoF-Kinematics)  
@@ -1660,10 +1660,10 @@ x 또는 y 값을 조금씩 바꿔 로봇이 팔을 뻗을 수 있는 범위(작
 
 ### ➡️ 더 알아보기  
 라쿤봇의 작업영역을 더 자세히 알고 싶다면 아래 링크에서 확인할 수 있습니다.  
-[**라쿤봇 작업 영역**](https://github.com/RobomationLAB/RaccoonBot_Guide_KR/wiki/%EB%A1%9C%EB%B4%87-%EC%82%AC%EC%96%91#%EC%9E%91%EC%97%85-%EC%98%81%EC%97%AD-workspace)  
+[**라쿤봇 작업 영역**](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%84%A4%EB%AA%85#%EC%9E%91%EC%97%85-%EC%98%81%EC%97%AD-workspace)  
 
 라쿤봇의 좌표계를 더 자세히 알고 싶다면 아래 링크에서 확인할 수 있습니다.  
-[**라쿤봇 좌표계**](https://github.com/RobomationLAB/RaccoonBot_Guide_KR/wiki/%EB%A1%9C%EB%B4%87-%EC%82%AC%EC%96%91#%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A2%8C%ED%91%9C%EA%B3%84-base-coordinate-system)  
+[**라쿤봇 좌표계**](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EC%84%A4%EB%AA%85#%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%A2%8C%ED%91%9C%EA%B3%84-base-coordinate-system)  
 
 역기구학과 순기구학을 더 자세히 알고 싶다면 아래 링크에서 확인할 수 있습니다.  
 [**역기구학과 순기구학**](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/4DoF-Kinematics)  
