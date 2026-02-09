@@ -18,7 +18,7 @@
 - [Raccoon](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/생성-및-해제#raccoon)
 - [Raccoon(index)](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/생성-및-해제#raccoonindex)
 - [Raccoon(port_name)](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/생성-및-해제#raccoonport_name)
-- [Raccoon(index, port_name)](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/생성-및-해제#raccoonindexport_name)
+- [Raccoon(index, port_name)](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/생성-및-해제#raccoonindex-port_name)
 
 </details>
 
@@ -40,7 +40,8 @@
 
 <details>
     <summary><a href="https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/관절-제어#관절-속도-설정">관절 속도 설정</a></summary>
-- [velocity(joint, value)](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/관절-제어#velocityjoint-value)
+    
+- [velocity(joint, value)](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/관절-제어#velocityjoint-value) 
 - [velocity(joint1, joint2, joint3, joint4)](https://github.com/RobomationLAB/RaccoonBot_API_KR/wiki/관절-제어#velocityjoint1-joint2-joint3-joint4)
 
 </details>
